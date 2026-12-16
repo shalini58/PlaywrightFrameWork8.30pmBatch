@@ -22,6 +22,7 @@ let homePage: HomePage;
 let registrationPage: RegistrationPage;
 let config: TestConfig;
 
+
 test.beforeEach(async ({ page }) => {
  config = new TestConfig();
  // Navigate to application URL 
