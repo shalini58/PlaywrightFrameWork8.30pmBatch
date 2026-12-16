@@ -29,7 +29,7 @@ test.beforeEach(async ({ page }) => {
   config = new TestConfig(); // Load config (URL, credentials)
   // Navigate to the application URL
   await page.goto(config.appurl); // Navigate to base URL
-
+Console.log("New Merge Code");
   // Initialize page objects
   homePage = new HomePage(page);
   loginPage = new LoginPage(page);
