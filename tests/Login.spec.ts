@@ -30,6 +30,7 @@ test.beforeEach(async ({ page }) => {
   // Navigate to the application URL
   await page.goto(config.appurl); // Navigate to base URL
 Console.log("New Merge Code");
+Console.log("Shalini Code");
   // Initialize page objects
   homePage = new HomePage(page);
   loginPage = new LoginPage(page);
